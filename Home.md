@@ -1,6 +1,6 @@
 ## Posibles investigaciones 
 En reunión con Felipe Arboleda, Esteban, @brolin, @son0p
-* Retrasos estrategicos del sistema de salud con objetivos macabros.
+* Retrasos estrategicos del sistema de salud con objetivos macabros. [Ir a proyecto](https://github.com/son0p/dataPatata/wiki/sistema_salud)
 * Como se moviliza la ciudad con relación a un evento
 * Qué relación con la delincuencia tiene la movilidad de la ciudad
 * Obsolescencia laboral
