@@ -12,6 +12,6 @@ En reunión con Felipe Arboleda, Esteban, @brolin, @son0p
 * Relación géneros musicales con paternidad temprana
 * Elementos seductores en los barrios
 * Mineria semántica en slogans de campañas políticas
-* Minería semántica en epitafios del cementerio de san pedro, en línea de tiempo (alusiones al fútbol)
+* Minería semántica en epitafios del cementerio de san pedro, en línea de tiempo (alusiones al fútbol)[Ir a proyecto](https://github.com/son0p/dataPatata/wiki/Visualizaci%C3%B3n-cementerio)
 
 
