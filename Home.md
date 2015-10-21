@@ -13,5 +13,5 @@ En reunión con Felipe Arboleda, Esteban, @brolin, @son0p
 * Elementos seductores en los barrios
 * Mineria semántica en slogans de campañas políticas
 * Minería semántica en epitafios del cementerio de san pedro, en línea de tiempo (alusiones al fútbol)
- 
+
 
