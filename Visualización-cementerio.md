@@ -15,6 +15,7 @@ Hoy (2015-11-04) con esteban estuvimos experimentando un procedimiento usando Ma
 2.  Convertir a blanco y negro. _Usando imagemagick en linux se escribe en la consola **convert -type Grayscale input_image output_image**_ http://www.imagemagick.org/discourse-server/viewtopic.php?f=1&t=11400
 3.  Aplicar un sharp a la imagen _**convert -unsharp 1.2x1.2x5+0 input_image output_image**_ http://redskiesatnight.com/2005/04/06/sharpening-using-image-magick/
 4.  Aplicar text extraction. _curl -T imagen_a_convertir http://beta.offenedaten.de:9998/tika_ http://givemetext.okfnlabs.org/
+5.  El texto a veces es extraído con imprecisiones. Se puede usar un algoritmo como este http://norvig.com/spell-correct.html para corregir las palabras
 
 En Mathematica hay funciones análogos que cada uno de estos pasos.
 
