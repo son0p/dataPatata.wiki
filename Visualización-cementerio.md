@@ -22,6 +22,6 @@ En Mathematica hay funciones análogos que cada uno de estos pasos.
 
 DATOS CEMENTERIO SAN PEDRO:
 
-Hoy 18 de noviembre, hable con Patricia García y nos citamos para vernos el próximo jueves a las 10 am en el museo. Si alguno se anima vamos. Tenemos un dato numérico: son cerca de 40 mil tumbas. No tienen la base de datos de nombres y fechas, ni de epitafios.
+Hoy 18 de noviembre, hablé con Patricia García, una de las directoras del cementerio, y nos citamos para vernos allá el próximo jueves a las 10 am. Si alguno se anima vamos. Tenemos un dato numérico: son cerca de 40 mil tumbas. No tienen la base de datos de nombres y fechas, ni de epitafios.
 
 
